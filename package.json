@@ -1,0 +1,31 @@
+{
+  "name": "aplicaempleo-ai",
+  "version": "2.0.0",
+  "description": "Autonomous, local-first multi-portal job application engine with 0% AI Slop 1-page CVs, ethical account-safety anti-ban pacing, universal /careers scanner, Gmail IMAP OTP verifier, and an Apple × Meta Astryx ELI5 interface.",
+  "type": "module",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js",
+    "dev": "node run.js --dev",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server run test",
+    "setup": "npm --prefix server install && npm --prefix client install && npm --prefix client run build"
+  },
+  "keywords": [
+    "job-search",
+    "ai-agent",
+    "playwright",
+    "ats",
+    "resume-builder",
+    "astryx",
+    "ollama",
+    "openrouter",
+    "career-automation",
+    "local-first"
+  ],
+  "author": "venezuela412",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

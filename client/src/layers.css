@@ -1,0 +1,2 @@
+/* Orden explícito de capas CSS para compatibilidad total con Meta Astryx (@astryxdesign/core) */
+@layer reset, astryx-base, app;

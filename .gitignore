@@ -1,0 +1,59 @@
+# ==========================================================================
+# Dependencias y artefactos de compilación
+# ==========================================================================
+node_modules/
+client/node_modules/
+server/node_modules/
+desktop/node_modules/
+client/dist/
+desktop/NVIDIA Corporation/
+*.tsbuildinfo
+
+# ==========================================================================
+# Base de datos local SQLite, copias de seguridad y archivos temporales
+# ==========================================================================
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.db.bak*
+server/aplicaempleo.db*
+
+# ==========================================================================
+# Sesiones de navegador, cookies y credenciales locales (NUNCA subir a Git)
+# ==========================================================================
+server/chrome_user_session/
+chrome_user_session/
+server/sessions_state.json
+server/platforms_backup.json
+server/profile_backup_*.json
+profile_backup_*.json
+.env
+.env.*
+!.env.example
+
+# ==========================================================================
+# CVs personales, PDFs, fotos, historial privado y notas locales
+# ==========================================================================
+*.pdf
+*.docx
+server/adapted_cvs/
+adapted_cvs/
+server/_tmp_suite/
+docs/applied_cvs/
+docs/applied_jobs.md
+docs/ui_screenshots/
+docs/profile_photo.*
+docs/superantigravity/
+BRIEFING.md
+
+# ==========================================================================
+# Logs, cachés de editor y configuración local de agentes
+# ==========================================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.claude/
+.DS_Store
+Thumbs.db

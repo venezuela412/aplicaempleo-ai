@@ -1,0 +1,14 @@
+{
+  "name": "aplicaempleo-desktop",
+  "version": "1.0.0",
+  "description": "App de escritorio de AplicaEmpleo AUTÓMATICO (Electron)",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

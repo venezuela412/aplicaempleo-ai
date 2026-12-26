@@ -1,0 +1,19 @@
+{
+  "name": "aplicaempleo-server",
+  "version": "1.0.0",
+  "description": "Servidor backend local-first y base de datos para AplicaEmpleo AUTÓMATICO",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/queue.test.js && node tests/formfiller.fixtures.test.js && node tests/linkedin.parse.test.js && node tests/orchestrator.dryrun.test.js && node tests/answers.truth.test.js && node tests/intelligence.test.js && node tests/emailVerifier.test.js && node tests/careersScanner.test.js && node tests/safetyGovernor.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "playwright": "^1.44.0",
+    "sqlite3": "^5.1.7",
+    "ws": "^8.17.0"
+  }
+}
